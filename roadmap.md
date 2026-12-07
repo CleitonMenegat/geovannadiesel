@@ -1,0 +1,27 @@
+# Roadmap
+
+- [x] Migrar perfis existentes de dias para antecedência em horas
+- [x] Calcular cada envio pelo horário do atendimento menos a antecedência
+- [x] Atualizar cadastro, lista de perfis e Lista do Dia
+- [x] Ajustar execução automática para verificação a cada minuto
+- [x] Validar cálculos, tela e execução
+- [x] Alterar autenticação da W-API de Bearer token para cabeçalho apikey
+- [x] Consolidar configuração W-API exclusivamente por API Key
+- [x] Criar tela de contatos WhatsApp com nome, telefone e status
+- [x] Corrigir autenticação da W-API para token Bearer
+- [x] Impedir repetição contínua de falhas nos lembretes automáticos
+- [x] Remover falhas duplicadas do histórico preservando sucessos e a falha mais recente
+- [x] Validar contenção dos logs e envios automáticos
+- [x] Adicionar filtro por convênio em Agendamentos
+- [x] Exibir total de agendamentos filtrados no período
+- [x] Validar filtros e totalizador em desktop e celular
+- [x] Substituir o filtro de data única por data inicial e data final
+- [x] Listar por padrão todos os agendamentos do dia em diante
+- [x] Corrigir o formato da data automática usada quando os filtros estão vazios
+- [x] Exibir falhas de consulta sem confundir com uma lista vazia
+- [x] Criar submenu de Agendamentos
+- [x] Criar relatório anual de atendimentos por convênio
+- [x] Criar relatório mensal de atendimentos por convênio
+- [x] Agrupar Mensagens em Massa, Templates e Contatos WhatsApp no submenu Configurações
+- [x] Agrupar Tipos de Serviço e Convênios no submenu Configurações
+- [x] Substituir o mês por data inicial e final no relatório por convênios
