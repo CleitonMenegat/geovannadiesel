@@ -25,3 +25,6 @@
 - [x] Agrupar Mensagens em Massa, Templates e Contatos WhatsApp no submenu Configurações
 - [x] Agrupar Tipos de Serviço e Convênios no submenu Configurações
 - [x] Substituir o mês por data inicial e final no relatório por convênios
+- [x] Restringir as sete tabelas selecionadas e arquivos da clínica à equipe aprovada
+- [x] Validar acesso autorizado e bloqueio de contas não aprovadas
+- [x] Atualizar o estado dos oito problemas selecionados

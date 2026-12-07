@@ -1,5 +1,13 @@
 {
   "version": "7",
   "dialect": "postgresql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796682456263,
+      "tag": "0000_restrict_selected_clinic_access_to_approved_team",
+      "breakpoints": true
+    }
+  ]
 }
